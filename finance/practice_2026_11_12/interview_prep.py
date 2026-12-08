@@ -15,7 +15,7 @@ class Solution:
                 result.append(current)
         return result
 
-    def solveKnapsack(self, profits, weights, capacity):
+    def solveKnapsack(self, profits: list[int], weights: list[int], capacity: int):
         memo: dict[tuple[int, int, int], int] = {}
 
         def recur(i, profit, cap):
